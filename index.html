@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yohannes Dereje | AI Engineer & Software Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ─── CURSOR ─── -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>YD<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="assets/resume.pdf" target="_blank" class="btn-nav">Resume</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── MOBILE MENU ─── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" onclick="closeMobile()">About</a></li>
+      <li><a href="#skills" onclick="closeMobile()">Skills</a></li>
+      <li><a href="#projects" onclick="closeMobile()">Projects</a></li>
+      <li><a href="#experience" onclick="closeMobile()">Experience</a></li>
+      <li><a href="#certificates" onclick="closeMobile()">Certificates</a></li>
+      <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+    <div class="hero-photo-bg">
+      <img src="assets/images/profile.png" alt="Yohannes Dereje" />
+    </div>
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">
+          <span class="terminal-prompt">$&nbsp;</span>
+          <span class="typed-greeting"></span>
+        </p>
+        <h1 class="hero-name">Yohannes <span class="glow-text">Dereje</span></h1>
+        <div class="hero-roles">
+          <span class="role-tag">AI Engineer</span>
+          <span class="divider">·</span>
+          <span class="role-tag">Forward Deployed Engineer</span>
+          <span class="divider">·</span>
+          <span class="role-tag">Full-Stack Developer</span>
+        </div>
+        <p class="hero-tagline">
+          Building production-grade AI systems that think, audit, and deploy — from agent orchestration to enterprise intelligence.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">
+            <i class="fas fa-rocket"></i> View Projects
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <i class="fas fa-paper-plane"></i> Get in Touch
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">9</span>
+            <span class="stat-label">AI Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">720h</span>
+            <span class="stat-label">FDE Training</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3rd</span>
+            <span class="stat-label">Hackathon Place</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 01</span>
+        <h2>About <span class="glow-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm a <strong>Software Engineer & AI Engineer</strong> based in Addis Ababa, Ethiopia, with a BSc in Software Engineering from Jimma University (CGPA 3.39/4.00).
+          </p>
+          <p>
+            I completed a 720-hour intensive AI Engineering program at <strong>10 Academy</strong>, earning a certificate <em>with Distinction</em> — covering AI Agent Engineering, AI Evaluation Engineering, and Forward Deployed Engineering. I specialize in building production-grade agentic systems: multi-agent LangGraph pipelines, document intelligence systems, codebase intelligence tools, and enterprise audit infrastructure.
+          </p>
+          <p>
+            My background spans full-stack development (React, Node.js, MERN stack) and mobile development (Flutter), complemented by a 4-month internship at <strong>TechBridge Software Solutions</strong> and an active role as a software development tutor at <strong>Evangadi Tech</strong>.
+          </p>
+          <p>
+            Beyond code, I'm a published Amharic writer, a campus ministry president who led 100+ students, a <strong>3rd-place Hackathon winner</strong> (WheatLens — AI & IoT agricultural disease detection), and an Orthodox Deacon with 4+ years of community leadership.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Addis Ababa, Ethiopia</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>BSc Software Engineering, Jimma University</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-trophy"></i>
+              <span>3rd Place Hackathon — JUIIC, 25,000 ETB prize</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-language"></i>
+              <span>Amharic · English · Geez</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-terminal">
+          <div class="terminal-header">
+            <span class="t-dot red"></span>
+            <span class="t-dot yellow"></span>
+            <span class="t-dot green"></span>
+            <span class="t-title">yohannes@fde:~$</span>
+          </div>
+          <div class="terminal-body">
+            <div class="t-line"><span class="t-key">name</span><span class="t-eq">:</span> <span class="t-val">"Yohannes Dereje Negash"</span></div>
+            <div class="t-line"><span class="t-key">role</span><span class="t-eq">:</span> <span class="t-val">"AI Engineer & FDE"</span></div>
+            <div class="t-line"><span class="t-key">location</span><span class="t-eq">:</span> <span class="t-val">"Addis Ababa, ET"</span></div>
+            <div class="t-line"><span class="t-key">education</span><span class="t-eq">:</span> <span class="t-val">"BSc SE, Jimma Univ."</span></div>
+            <div class="t-line"><span class="t-key">cgpa</span><span class="t-eq">:</span> <span class="t-val">3.39 / 4.00</span></div>
+            <div class="t-line"><span class="t-key">ai_training</span><span class="t-eq">:</span> <span class="t-val">"720h @ 10 Academy"</span></div>
+            <div class="t-line"><span class="t-key">distinction</span><span class="t-eq">:</span> <span class="t-val t-green">true</span></div>
+            <div class="t-line"><span class="t-key">projects</span><span class="t-eq">:</span> <span class="t-val">9 AI systems built</span></div>
+            <div class="t-line"><span class="t-key">hackathon</span><span class="t-eq">:</span> <span class="t-val t-yellow">"3rd place 🏆"</span></div>
+            <div class="t-line"><span class="t-key">status</span><span class="t-eq">:</span> <span class="t-val t-green">"open to opportunities"</span></div>
+            <div class="t-cursor">█</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 02</span>
+        <h2>Skills &amp; <span class="glow-text">Tech Stack</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-brain"></i></div>
+          <h3>AI & Agents</h3>
+          <div class="skill-tags">
+            <span>LangGraph</span><span>LangChain</span><span>Multi-Agent Systems</span>
+            <span>LLM Orchestration</span><span>RAG</span><span>Prompt Engineering</span>
+            <span>AI Evaluation</span><span>Pydantic AI</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>JavaScript</span><span>TypeScript</span>
+            <span>Dart</span><span>SQL</span><span>C++</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-globe"></i></div>
+          <h3>Web & Full-Stack</h3>
+          <div class="skill-tags">
+            <span>React.js</span><span>Node.js</span><span>Express.js</span>
+            <span>REST APIs</span><span>HTML/CSS</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Mobile & Design</h3>
+          <div class="skill-tags">
+            <span>Flutter</span><span>Dart</span><span>Figma</span><span>Canva</span><span>UI/UX Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-robot"></i></div>
+          <h3>AI Tools & Frameworks</h3>
+          <div class="skill-tags">
+            <span>Claude API</span><span>OpenAI</span><span>Gemini</span>
+            <span>LangSmith</span><span>ChromaDB</span><span>FAISS</span>
+            <span>tree-sitter</span><span>sqlglot</span><span>Docling</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools & DevOps</h3>
+          <div class="skill-tags">
+            <span>Git & GitHub</span><span>Docker</span><span>VS Code</span>
+            <span>uv</span><span>SQLite</span><span>NetworkX</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 03</span>
+        <h2>AI <span class="glow-text">Projects</span></h2>
+        <p class="section-sub">9 production-grade AI systems built during the 10 Academy TRP1 program</p>
+      </div>
+
+      <!-- FEATURED -->
+      <div class="featured-label"><i class="fas fa-star"></i> Featured Projects</div>
+      <div class="projects-featured">
+
+        <div class="project-card featured">
+          <div class="project-week">Week 3</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-file-alt"></i></div>
+            <div class="project-badges">
+              <span class="badge badge-python">Python</span>
+              <span class="badge badge-langgraph">LangGraph</span>
+              <span class="badge badge-ai">AI</span>
+            </div>
+          </div>
+          <h3>The Document Intelligence Refinery</h3>
+          <p>A production-grade, 5-stage agentic pipeline that ingests heterogeneous documents (PDFs, scanned images, spreadsheets) and emits structured, queryable, spatially-indexed knowledge. Features multi-strategy extraction (Fast Text → Layout-Aware → Vision-Augmented), semantic chunking with provenance, PageIndex navigation, and a LangGraph query agent with full citation chains.</p>
+          <div class="project-tech">
+            <span>Docling</span><span>MinerU</span><span>pdfplumber</span><span>ChromaDB</span><span>SQLite</span><span>LangGraph</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/YohannesDereje/The-Document-Intelligence-Refinery" target="_blank" class="proj-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-week">Week 10</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="project-badges">
+              <span class="badge badge-python">Python</span>
+              <span class="badge badge-langgraph">LangGraph</span>
+              <span class="badge badge-ai">Sales AI</span>
+            </div>
+          </div>
+          <h3>The Conversion Engine</h3>
+          <p>An autonomous sales automation agent that converts leads into customers through intelligent multi-step workflows. Built with LangGraph for stateful conversation management, integrating CRM systems, email automation, and real-time lead scoring to maximize conversion rates at enterprise scale.</p>
+          <div class="project-tech">
+            <span>LangGraph</span><span>LangChain</span><span>Python</span><span>CRM Integration</span><span>Pydantic</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/YohannesDereje/The-Conversion-Engine" target="_blank" class="proj-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-week">Week 4</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-map"></i></div>
+            <div class="project-badges">
+              <span class="badge badge-python">Python</span>
+              <span class="badge badge-langgraph">Multi-Agent</span>
+              <span class="badge badge-ai">Code Intel</span>
+            </div>
+          </div>
+          <h3>The Brownfield Cartographer</h3>
+          <p>A multi-agent codebase intelligence system that ingests any GitHub repository and produces a living, queryable knowledge graph. Features AST-based static analysis via tree-sitter, data lineage DAG construction via sqlglot, LLM-powered semantic purpose extraction, and an FDE Day-One Brief that answers the 5 critical questions every engineer needs in 72 hours.</p>
+          <div class="project-tech">
+            <span>tree-sitter</span><span>sqlglot</span><span>NetworkX</span><span>LangGraph</span><span>ChromaDB</span><span>Pydantic</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/YohannesDereje/The-Brownfield-Cartographer" target="_blank" class="proj-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-week">Week 7</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="project-badges">
+              <span class="badge badge-python">Python</span>
+              <span class="badge badge-ai">Data Quality</span>
+              <span class="badge badge-langgraph">Governance</span>
+            </div>
+          </div>
+          <h3>The Data Contract Enforcer</h3>
+          <p>An enterprise data governance system that enforces data contracts across pipelines. Automatically validates schema compliance, detects drift, enforces SLAs, and generates audit reports — ensuring data quality and trust across the entire data platform with zero manual intervention.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Pydantic</span><span>LangGraph</span><span>SQLite</span><span>YAML</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/YohannesDereje/The-Data-Contract-Enforcer" target="_blank" class="proj-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ALL PROJECTS -->
+      <div class="featured-label" style="margin-top: 3rem;"><i class="fas fa-code-branch"></i> All AI Projects</div>
+      <div class="projects-grid">
+
+        <div class="project-card-sm">
+          <div class="project-week-sm">W1</div>
+          <div class="psm-icon"><i class="fas fa-code"></i></div>
+          <h4>AI-Native IDE & Intent-Code Traceability</h4>
+          <p>Forked Roo Code into a governed AI-Native IDE with a deterministic hook system, intent-AST linking, parallel agent orchestration, and cryptographic content hashing.</p>
+          <div class="psm-tech"><span>TypeScript</span><span>VS Code API</span><span>YAML</span><span>SHA-256</span></div>
+          <a href="https://github.com/YohannesDereje/Roo-Code" target="_blank" class="psm-link"><i class="fab fa-github"></i> View</a>
+        </div>
+
+        <div class="project-card-sm">
+          <div class="project-week-sm">W2</div>
+          <div class="psm-icon"><i class="fas fa-gavel"></i></div>
+          <h4>The Automaton Auditor</h4>
+          <p>A Digital Courtroom: deep LangGraph swarm with Forensic Detectives, Dialectical Judges (Prosecutor, Defense, TechLead), and a Chief Justice synthesis engine for autonomous code governance.</p>
+          <div class="psm-tech"><span>LangGraph</span><span>Pydantic</span><span>AST</span><span>LangSmith</span></div>
+          <a href="https://github.com/YohannesDereje/Automation-Auditor" target="_blank" class="psm-link"><i class="fab fa-github"></i> View</a>
+        </div>
+
+        <div class="project-card-sm">
+          <div class="project-week-sm">W5</div>
+          <div class="psm-icon"><i class="fas fa-database"></i></div>
+          <h4>APEX LEDGER — Agentic Event Store</h4>
+          <p>Enterprise-grade agentic event store and audit infrastructure for tracking every AI agent action with immutable, append-only ledger semantics and real-time audit capabilities.</p>
+          <div class="psm-tech"><span>Python</span><span>SQLite</span><span>LangGraph</span><span>JSONL</span></div>
+          <a href="https://github.com/YohannesDereje/APEX_LEDGER" target="_blank" class="psm-link"><i class="fab fa-github"></i> View</a>
+        </div>
+
+        <div class="project-card-sm">
+          <div class="project-week-sm">W8-9</div>
+          <div class="psm-icon"><i class="fas fa-chart-bar"></i></div>
+          <h4>Oracle Forge — Data Analytics Agent</h4>
+          <p>An intelligent data analytics agent that autonomously queries, analyzes, and interprets complex datasets, generating actionable insights and visual reports on demand.</p>
+          <div class="psm-tech"><span>Python</span><span>LangChain</span><span>Pandas</span><span>SQL</span></div>
+          <a href="https://github.com/YohannesDereje/data-analytics-agent" target="_blank" class="psm-link"><i class="fab fa-github"></i> View</a>
+        </div>
+
+        <div class="project-card-sm">
+          <div class="project-week-sm">W11</div>
+          <div class="psm-icon"><i class="fas fa-vial"></i></div>
+          <h4>Sales Agent Evaluation Bench</h4>
+          <p>A comprehensive evaluation framework for benchmarking AI sales agents — measuring conversation quality, conversion rates, and goal achievement with structured scoring rubrics and automated test suites.</p>
+          <div class="psm-tech"><span>Python</span><span>LangGraph</span><span>Pydantic</span><span>LangSmith</span></div>
+          <a href="https://github.com/YohannesDereje/Sales-Agent-Evaluation-Bench" target="_blank" class="psm-link"><i class="fab fa-github"></i> View</a>
+        </div>
+
+      </div>
+
+      <!-- OTHER PROJECTS -->
+      <div class="featured-label" style="margin-top: 3rem;"><i class="fas fa-layer-group"></i> Other Projects</div>
+      <div class="projects-grid">
+        <div class="project-card-sm">
+          <div class="psm-icon"><i class="fas fa-seedling"></i></div>
+          <h4>WheatLens — AI & IoT Disease Detection</h4>
+          <p>AI and IoT-based solution for detecting agricultural diseases in wheat crops. Won 3rd place and a 25,000 ETB prize at the Jimma University Innovation & Incubation Center Hackathon.</p>
+          <div class="psm-tech"><span>AI/ML</span><span>IoT</span><span>Python</span></div>
+          <span class="psm-award"><i class="fas fa-trophy"></i> Hackathon 3rd Place</span>
+        </div>
+        <div class="project-card-sm">
+          <div class="psm-icon"><i class="fas fa-pills"></i></div>
+          <h4>Pharmacy Stock Management ERP</h4>
+          <p>A full ERP system for pharmacy management including stock tracking, sales streamlining, and inventory management. Designed the frontend with Flutter and Figma.</p>
+          <div class="psm-tech"><span>Flutter</span><span>Dart</span><span>Figma</span><span>Node.js</span></div>
+        </div>
+        <div class="project-card-sm">
+          <div class="psm-icon"><i class="fas fa-comments"></i></div>
+          <h4>Evangadi Forum</h4>
+          <p>Contributed to the development of a full-stack Q&A platform similar to Stack Overflow — enabling students to ask, answer, and share knowledge.</p>
+          <div class="psm-tech"><span>React</span><span>Node.js</span><span>MySQL</span><span>Express</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 04</span>
+        <h2>Experience &amp; <span class="glow-text">Education</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Sep 2025 – Present</div>
+          <div class="tl-card">
+            <div class="tl-company">Evangadi Tech</div>
+            <div class="tl-role">Private Tutor — Software Development</div>
+            <ul>
+              <li>Mentoring international students in full-stack software development concepts</li>
+              <li>Delivering one-on-one and small-group sessions in professional English</li>
+              <li>Supporting students in improving problem-solving skills and code quality</li>
+            </ul>
+            <div class="tl-tags"><span>React</span><span>Node.js</span><span>Teaching</span><span>Mentorship</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot active"></div>
+          <div class="tl-date">Jan 2026 – May 2026</div>
+          <div class="tl-card highlight">
+            <div class="tl-company">10 Academy — TRP1 Program</div>
+            <div class="tl-role">AI Agent Engineering Trainee <span class="tl-badge">with Distinction</span></div>
+            <ul>
+              <li>Completed 720-hour intensive program in AI Agent Engineering, AI Evaluation Engineering, and Forward Deployed Engineering</li>
+              <li>Built 9 production-grade AI systems across 12 weeks of project-based training</li>
+              <li>Earned certificate with Distinction — top performer cohort</li>
+            </ul>
+            <div class="tl-tags"><span>LangGraph</span><span>Python</span><span>Multi-Agent</span><span>FDE</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Aug 2024 – Sep 2025</div>
+          <div class="tl-card">
+            <div class="tl-company">Nicodemus Night School</div>
+            <div class="tl-role">Student Director & Manager</div>
+            <ul>
+              <li>Led and managed academic and operational activities for an online learning program</li>
+              <li>Coordinated instructors, schedules, and learning resources</li>
+              <li>Supervised students and supported instructors to improve learning outcomes</li>
+            </ul>
+            <div class="tl-tags"><span>Leadership</span><span>Management</span><span>EdTech</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Feb 2024 – Aug 2024</div>
+          <div class="tl-card">
+            <div class="tl-company">TechBridge Software Solutions</div>
+            <div class="tl-role">Frontend Flutter Developer — Internship</div>
+            <ul>
+              <li>Designed UI/UX using Figma for production-ready mobile applications</li>
+              <li>Developed frontend alongside a cross-functional team</li>
+              <li>Contributed to the Department of Software Design and Development</li>
+            </ul>
+            <div class="tl-tags"><span>Flutter</span><span>Dart</span><span>Figma</span><span>UI/UX</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Jan 2023 – Feb 2024</div>
+          <div class="tl-card">
+            <div class="tl-company">Evangadi Tech</div>
+            <div class="tl-role">Full-Stack Bootcamp (MERN)</div>
+            <ul>
+              <li>6-month intensive bootcamp in React.js, Node.js, Express, MySQL</li>
+              <li>Built real-world projects including Evangadi Forum Q&A platform</li>
+            </ul>
+            <div class="tl-tags"><span>React</span><span>Node.js</span><span>MySQL</span><span>MERN</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Aug 2020 – Jun 2025</div>
+          <div class="tl-card">
+            <div class="tl-company">Jimma University</div>
+            <div class="tl-role">BSc in Software Engineering — CGPA 3.39/4.00</div>
+            <ul>
+              <li>Relevant coursework: Data Structures, Algorithms, System Design, Cloud Computing, Distributed Systems, Database Management</li>
+              <li>Campus Ministry President — led 100+ students</li>
+            </ul>
+            <div class="tl-tags"><span>Python</span><span>C++</span><span>DBMS</span><span>System Design</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CERTIFICATES ─── -->
+  <section id="certificates">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 05</span>
+        <h2>Certificates &amp; <span class="glow-text">Awards</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card cert-featured">
+          <div class="cert-glow"></div>
+          <div class="cert-ribbon">Top Achievement</div>
+          <div class="cert-icon"><i class="fas fa-award"></i></div>
+          <div class="cert-issuer">10 Academy</div>
+          <h3>AI Agent Engineering, AI Evaluation Engineering & Forward Deployed Engineering</h3>
+          <div class="cert-distinction">with Distinction</div>
+          <p>Awarded upon successful completion of the TRP intensive (720 hours) Training Program — 12 weeks of project-based training in AI Agent Engineering, AI Evaluation Engineering, and Forward Deployed Engineering.</p>
+          <div class="cert-meta">
+            <span><i class="fas fa-calendar"></i> May 2026</span>
+            <span><i class="fas fa-clock"></i> 720 hours</span>
+          </div>
+          <a href="assets/certificates/10academy_certificate.pdf" target="_blank" class="cert-btn">
+            <i class="fas fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+          <div class="cert-issuer">Evangadi Tech</div>
+          <h3>Full Stack Web Development (MERN) Program</h3>
+          <p>Successfully completed the Full Stack Web Development MERN program offered by Evangadi INC, covering React.js, Node.js, Express.js, and MySQL.</p>
+          <div class="cert-meta">
+            <span><i class="fas fa-calendar"></i> Feb 15, 2024</span>
+            <span><i class="fas fa-clock"></i> 6 months</span>
+          </div>
+          <a href="assets/certificates/YohannesDereje_evangadi.jpg" target="_blank" class="cert-btn">
+            <i class="fas fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fas fa-mobile-alt"></i></div>
+          <div class="cert-issuer">TechBridge Software Solutions</div>
+          <h3>Internship Completion Certificate — Frontend Flutter Developer</h3>
+          <p>Certified completion of internship as a Frontend Flutter Developer in the Department of Software Design and Development. Signed by CEO Betelhem Assefa.</p>
+          <div class="cert-meta">
+            <span><i class="fas fa-calendar"></i> Nov 21, 2024</span>
+          </div>
+          <a href="assets/certificates/techbridge_certificate.pdf" target="_blank" class="cert-btn">
+            <i class="fas fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+
+      </div>
+
+      <!-- AWARDS -->
+      <div class="awards-grid">
+        <div class="award-card">
+          <div class="award-icon"><i class="fas fa-trophy"></i></div>
+          <div class="award-info">
+            <h4>Hackathon 3rd Place — 25,000 ETB Prize</h4>
+            <p>Led a team of 3 in designing WheatLens, an AI & IoT solution for detecting agricultural diseases. Won 3rd place at the Jimma University Innovation & Incubation Center Hackathon.</p>
+            <span class="award-date">December 2024 · JUIIC</span>
+          </div>
+        </div>
+        <div class="award-card">
+          <div class="award-icon"><i class="fas fa-medal"></i></div>
+          <div class="award-info">
+            <h4>Best Delegate Award — Model United Nations</h4>
+            <p>Won the Best Delegate Award in the Model United Nations competition organized by Saint Joseph School MUN Club.</p>
+            <span class="award-date">April 2019 · Saint Joseph School</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 06</span>
+        <h2>Get In <span class="glow-text">Touch</span></h2>
+        <p class="section-sub">Open to AI Engineering, Software Engineering, and Full-Stack Developer opportunities.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-lead">I'm actively seeking opportunities where I can contribute my AI engineering expertise, leadership experience, and passion for building scalable, intelligent systems. Let's connect.</p>
+          <div class="contact-links">
+            <a href="mailto:yohannesdereje1712@gmail.com" class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>yohannesdereje1712@gmail.com</span>
+            </a>
+            <a href="https://github.com/YohannesDereje" target="_blank" class="contact-item">
+              <i class="fab fa-github"></i>
+              <span>github.com/YohannesDereje</span>
+            </a>
+            <a href="https://www.linkedin.com/in/yohannes-dereje17" target="_blank" class="contact-item">
+              <i class="fab fa-linkedin"></i>
+              <span>linkedin.com/in/yohannes-dereje17</span>
+            </a>
+            <div class="contact-item no-link">
+              <i class="fas fa-phone"></i>
+              <span>+251 931 580 530</span>
+            </div>
+            <div class="contact-item no-link">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Addis Ababa, Ethiopia</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn-primary full-width">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>YD<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p>Designed &amp; Built by <strong>Yohannes Dereje</strong> · Addis Ababa, Ethiopia</p>
+      <div class="footer-socials">
+        <a href="https://github.com/YohannesDereje" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/yohannes-dereje17" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:yohannesdereje1712@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
